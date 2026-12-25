@@ -1,0 +1,213 @@
+<resources>
+    <string name="app_name">OpticalTransfer</string>
+
+    <!-- Navigation -->
+    <string name="nav_send">Send</string>
+    <string name="nav_receive">Receive</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied</string>
+    <string name="action_copy_failed">Copy failed</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_help">Help</string>
+    <string name="action_got_it">Got it</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_show">Show</string>
+    <string name="action_paste">Paste</string>
+
+    <!-- Offline verification -->
+
+    <!-- Send Screen -->
+    <string name="send_title">Send</string>
+    <string name="send_mode_file">File</string>
+    <string name="send_mode_snippet">Text</string>
+    <string name="send_select_file">Select file</string>
+    <string name="send_change_file">Change file</string>
+    <string name="send_stop_transfer">Stop stream</string>
+    <string name="send_any_file_limit">Any file · up to %1$s</string>
+    <string name="send_snippet_label">Text to send · up to %1$s</string>
+    <string name="send_snippet_placeholder">Paste or type anything — a URL, config, key snippet, or long text…</string>
+    <string name="send_start_text_stream">Start text stream</string>
+    <string name="send_bytes_counter">%1$s / %2$s</string>
+    <string name="send_preset_robust">Robust</string>
+    <string name="send_preset_robust_sub">1465 B · 24 fps</string>
+    <string name="send_preset_balanced">Balanced</string>
+    <string name="send_preset_balanced_sub">1465 B · 30 fps</string>
+    <string name="send_preset_max_speed">Max Speed</string>
+    <string name="send_preset_max_speed_sub">2953 B · 60 fps</string>
+    <string name="send_tune">Tune</string>
+    <string name="send_fullscreen_hint">Tap code for fullscreen</string>
+    <string name="send_exit_fullscreen">Exit fullscreen</string>
+    <string name="send_brightness_hint">Raise brightness for faster scanning</string>
+    <string name="send_stall_warning">Frame timer paused for %1$s s — keep app in foreground</string>
+    <string name="send_preparing">Preparing payload…</string>
+    <string name="send_streaming">Streaming · %1$s</string>
+    <string name="send_specs_title">Stream specs</string>
+    <string name="send_spec_tx_rate">TX rate</string>
+    <string name="send_spec_frame_bytes">Frame size</string>
+    <string name="send_spec_qr">QR matrix</string>
+    <string name="send_spec_compression">Compression</string>
+    <string name="send_spec_blocks">Fountain K</string>
+    <string name="send_spec_payload">Payload</string>
+    <string name="send_compression_none">None</string>
+    <string name="send_compression_gzip">gzip → %1$s</string>
+    <string name="send_settings_title">Transfer settings</string>
+    <string name="send_setting_fps">TX frame rate (fps)</string>
+    <string name="send_setting_bytes">Bytes per frame</string>
+    <string name="send_setting_ecc">Error correction</string>
+    <string name="send_setting_layout">Grid layout</string>
+    <string name="send_layout_1">1 code</string>
+    <string name="send_layout_2">2 codes (1×2)</string>
+    <string name="send_layout_4">4 codes (2×2)</string>
+    <string name="send_layout_6">6 codes (2×3)</string>
+    <string name="send_setting_scale">Display size</string>
+    <string name="send_fps_note_60hz">Tip: On a 60 Hz display, 60 fps shows each frame for only one refresh cycle. Prefer 24–30 fps or 55 fps if the receiver drops frames.</string>
+    <string name="send_capacity_error">Payload (%1$s) needs %2$s blocks at %3$d B/frame (max %4$s). Increase frame size to at least %5$d B.</string>
+
+    <!-- Export Animation -->
+    <string name="export_action">Export animation</string>
+    <string name="export_title">Export looping animation</string>
+    <string name="export_desc">Save this optical stream as a looping APNG or numbered PNG sequence ZIP. Any camera pointed at playback can recover the file.</string>
+    <string name="export_format">Format</string>
+    <string name="export_format_apng">APNG</string>
+    <string name="export_format_zip">PNG sequence (ZIP)</string>
+    <string name="export_fps">Frame rate</string>
+    <string name="export_scale">Module scale</string>
+    <string name="export_cycles">Carousel cycles</string>
+    <string name="export_estimate">%1$s frames · ~%2$s · %3$s loop</string>
+    <string name="export_zip_limit">Too many frames (%1$s) for classic ZIP (max %2$s). Use APNG or fewer cycles.</string>
+    <string name="export_start">Export file</string>
+    <string name="export_progress">Rendering %1$d%% (%2$d / %3$d)</string>
+    <string name="export_done">Export saved successfully</string>
+    <string name="export_failed">Export failed: %1$s</string>
+
+    <!-- Receive Screen -->
+    <string name="receive_title">Receive</string>
+    <string name="receive_permission_title">Camera access needed</string>
+    <string name="receive_permission_body">OpticalTransfer uses the camera solely to decode optical QR streams locally. Nothing is ever recorded or sent over any network.</string>
+    <string name="receive_grant_camera">Grant camera access</string>
+    <string name="receive_open_settings">Open app settings</string>
+    <string name="receive_start_camera">Start scanning</string>
+    <string name="receive_stop_camera">Stop</string>
+    <string name="receive_searching">Searching for optical stream…</string>
+    <string name="receive_codes_locked">%1$d locked</string>
+    <string name="receive_progress_blocks">%1$s%% · %2$s / %3$s blocks</string>
+    <string name="receive_decoding_frames">%1$s frames · decoding</string>
+    <string name="receive_estimating_time">Estimating time…</string>
+    <string name="receive_eta_frames">~%1$s · %2$s frames</string>
+    <string name="receive_no_signal">Nothing happening?</string>
+    <string name="receive_tips_title">Troubleshooting tips</string>
+    <string name="receive_tip_bytes">On the sender, lower bytes / frame to %1$d B. 2953 B works best phone-to-phone up close, not on distant monitors.</string>
+    <string name="receive_tip_fps">Still nothing? Lower the sender TX rate to %1$d fps.</string>
+    <string name="receive_tip_fill">Fill the viewfinder with the code and steady your phone to prevent autofocus hunting.</string>
+    <string name="receive_tip_brightness">Turn the sending screen brightness all the way up and reduce glare.</string>
+    <string name="receive_settings_title">Receive settings</string>
+    <string name="receive_setting_camera">Camera lens</string>
+    <string name="receive_camera_auto">Auto (Rear)</string>
+    <string name="receive_camera_front">Front camera</string>
+    <string name="receive_camera_rear">Rear %1$s</string>
+    <string name="receive_setting_width">Capture width</string>
+    <string name="receive_setting_fps">Capture fps</string>
+    <string name="receive_setting_workers">Decode threads</string>
+    <string name="receive_auto_show">Show received content automatically</string>
+    <string name="receive_auto_show_sub">When off, media and text stay masked until you tap Show.</string>
+    <string name="receive_camera_actual">Active: %1$s @ %2$d fps · %3$d threads</string>
+    <string name="receive_camera_switch_failed">Could not switch lens; kept previous camera.</string>
+    <string name="receive_diagnostics_title">Live diagnostics</string>
+    <string name="receive_summary_title">Transfer summary</string>
+    <string name="receive_metric_cap">Capture fps</string>
+    <string name="receive_metric_dec">Decode fps</string>
+    <string name="receive_metric_goodput">Goodput</string>
+    <string name="receive_metric_elapsed">Elapsed</string>
+    <string name="receive_metric_frames">New / Dup</string>
+    <string name="receive_metric_blocks">Blocks K</string>
+    <string name="receive_metric_block_len">Block len</string>
+    <string name="receive_metric_payload">Payload</string>
+
+    <!-- Result Screen -->
+    <string name="result_complete">Transfer complete</string>
+    <string name="result_text_received">Text received</string>
+    <string name="result_sha_verified">SHA-256 verified</string>
+    <string name="result_gzip_decompressed">gzip decompressed</string>
+    <string name="result_stats">%1$s · %2$s · %3$s</string>
+    <string name="result_save_file">Save %1$s</string>
+    <string name="result_saved">Saved to device</string>
+    <string name="result_receive_another">Receive another</string>
+    <string name="result_privacy_masked">Hidden for privacy</string>
+    <string name="result_privacy_hint">Tap Show to reveal this %1$s.</string>
+    <string name="result_media_image">image</string>
+    <string name="result_media_video">video</string>
+    <string name="result_media_audio">audio</string>
+    <string name="result_media_text">text snippet</string>
+    <string name="result_clear_cache">Clear media cache</string>
+    <string name="result_cache_cleared">Media cache cleared</string>
+    <string name="result_failed_title">Transfer failed</string>
+    <string name="result_failed_detail">The recovered payload failed verification. Restart the sender and scan again.</string>
+
+    <!-- Wire Verdicts -->
+    <string name="verdict_older_sender">Sender is using an older Decimen format (v%1$d). Update the sending device.</string>
+    <string name="verdict_newer_sender">Sender is using a newer Decimen format (v%1$d). Update OpticalTransfer to receive it.</string>
+    <string name="verdict_unsupported_flags">This stream uses a feature this version cannot read. Update OpticalTransfer to receive it.</string>
+
+    <!-- Optical Errors -->
+    <string name="err_file_empty">Choose a non-empty file.</string>
+    <string name="err_file_over_limit">Files are limited to %1$s.</string>
+    <string name="err_file_name_too_long">The file name or media type is too long.</string>
+    <string name="err_inflate_overflow">The recovered file expands past its declared length.</string>
+    <string name="err_container_truncated">The recovered file header is incomplete.</string>
+    <string name="err_container_bad_magic">The recovered file header is invalid.</string>
+    <string name="err_container_bad_compression">The recovered file uses unsupported compression.</string>
+    <string name="err_container_length_mismatch">The recovered file length does not match its header.</string>
+    <string name="err_gzip_incomplete">The recovered gzip payload is incomplete.</string>
+    <string name="err_gzip_length_mismatch">The gzip payload length does not match its header.</string>
+    <string name="err_decompressed_length_mismatch">The decompressed length does not match its header.</string>
+    <string name="err_stream_checksum_mismatch">The optical stream checksum did not match.</string>
+    <string name="err_sha256_failed">The recovered file failed SHA-256 verification.</string>
+    <string name="err_snippet_empty">Paste or type some text before sending.</string>
+    <string name="err_snippet_over_limit">Text snippets are limited to %1$s.</string>
+    <string name="err_snippet_not_text">This stream is not a text snippet.</string>
+    <string name="err_snippet_bad_utf8">The recovered snippet is not valid UTF-8.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_dynamic_color">Dynamic color (Material You)</string>
+    <string name="settings_dynamic_color_sub">Adapt app colors to your wallpaper on Android 12+.</string>
+    <string name="settings_section_optical">Optical behavior</string>
+    <string name="settings_default_preset">Default send preset</string>
+    <string name="settings_auto_brightness">Max brightness in fullscreen</string>
+    <string name="settings_auto_brightness_sub">Boosts screen brightness automatically while presenting QR codes.</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_haptics_sub">Subtle vibrations on signal lock and transfer completion.</string>
+    <string name="settings_section_privacy">Privacy &amp; storage</string>
+    <string name="settings_media_cache">Temporary media cache</string>
+    <string name="settings_media_cache_empty">Empty (0 B)</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_sub">Protocol, compatibility &amp; project info</string>
+    <string name="settings_section_protocol">Protocol &amp; compatibility</string>
+    <string name="settings_wire_version">Wire format</string>
+    <string name="settings_wire_version_value">Wire v3 · DCF2 · Systematic-Carousel LT</string>
+    <string name="settings_interop">Compatibility</string>
+    <string name="settings_interop_value">Interoperable with decimen.app v0.5.0+ and OpticalTransfer Android peers.</string>
+
+    <!-- About Screen -->
+    <string name="about_title">About</string>
+    <string name="about_tagline">Air-gapped optical file &amp; text transfer</string>
+    <string name="about_section_project">Project</string>
+    <string name="about_author">Author</string>
+    <string name="about_github">GitHub repository</string>
+    <string name="about_back">Back</string>
+</resources>

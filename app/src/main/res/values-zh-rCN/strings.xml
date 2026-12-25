@@ -1,0 +1,213 @@
+<resources>
+    <string name="app_name">OpticalTransfer</string>
+
+    <!-- 导航 -->
+    <string name="nav_send">发送</string>
+    <string name="nav_receive">接收</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- 通用 -->
+    <string name="action_copy">复制</string>
+    <string name="action_copied">已复制</string>
+    <string name="action_copy_failed">复制失败</string>
+    <string name="action_close">关闭</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_share">分享</string>
+    <string name="action_save">保存</string>
+    <string name="action_clear">清除</string>
+    <string name="action_dismiss">忽略</string>
+    <string name="action_help">帮助</string>
+    <string name="action_got_it">知道了</string>
+    <string name="action_retry">重试</string>
+    <string name="action_stop">停止</string>
+    <string name="action_apply">应用</string>
+    <string name="action_show">显示</string>
+    <string name="action_paste">粘贴</string>
+
+    <!-- 离线状态 -->
+
+    <!-- 发送页 -->
+    <string name="send_title">发送</string>
+    <string name="send_mode_file">文件</string>
+    <string name="send_mode_snippet">文本</string>
+    <string name="send_select_file">选择文件</string>
+    <string name="send_change_file">更换文件</string>
+    <string name="send_stop_transfer">停止发送</string>
+    <string name="send_any_file_limit">任意文件 · 最大 %1$s</string>
+    <string name="send_snippet_label">要发送的文本 · 最长 %1$s</string>
+    <string name="send_snippet_placeholder">粘贴或输入任意内容——网址、配置信息、文本片段…</string>
+    <string name="send_start_text_stream">开始文本流</string>
+    <string name="send_bytes_counter">%1$s / %2$s</string>
+    <string name="send_preset_robust">稳健远距</string>
+    <string name="send_preset_robust_sub">1465 B · 24 fps</string>
+    <string name="send_preset_balanced">均衡推荐</string>
+    <string name="send_preset_balanced_sub">1465 B · 30 fps</string>
+    <string name="send_preset_max_speed">极速近距</string>
+    <string name="send_preset_max_speed_sub">2953 B · 60 fps</string>
+    <string name="send_tune">参数</string>
+    <string name="send_fullscreen_hint">点击二维码进入全屏</string>
+    <string name="send_exit_fullscreen">退出全屏</string>
+    <string name="send_brightness_hint">调高屏幕亮度可显著提升识别率</string>
+    <string name="send_stall_warning">渲染帧曾暂停 %1$s 秒，请保持应用在前台</string>
+    <string name="send_preparing">正在准备数据流…</string>
+    <string name="send_streaming">正在发送 · %1$s</string>
+    <string name="send_specs_title">当前流规格</string>
+    <string name="send_spec_tx_rate">发送速率</string>
+    <string name="send_spec_frame_bytes">帧载荷</string>
+    <string name="send_spec_qr">QR 矩阵</string>
+    <string name="send_spec_compression">压缩方式</string>
+    <string name="send_spec_blocks">喷泉块数 K</string>
+    <string name="send_spec_payload">载荷大小</string>
+    <string name="send_compression_none">未压缩</string>
+    <string name="send_compression_gzip">gzip → %1$s</string>
+    <string name="send_settings_title">传输参数设置</string>
+    <string name="send_setting_fps">发送帧率 (fps)</string>
+    <string name="send_setting_bytes">每帧字节数</string>
+    <string name="send_setting_ecc">纠错级别</string>
+    <string name="send_setting_layout">多码布局</string>
+    <string name="send_layout_1">1 个码</string>
+    <string name="send_layout_2">2 个码 (1×2)</string>
+    <string name="send_layout_4">4 个码 (2×2)</string>
+    <string name="send_layout_6">6 个码 (2×3)</string>
+    <string name="send_setting_scale">显示尺寸</string>
+    <string name="send_fps_note_60hz">提示：在 60 Hz 屏幕上按 60 fps 播放时每帧仅停留 1 个刷新周期，若接收端丢帧请切换至 24–30 fps 或 55 fps。</string>
+    <string name="send_capacity_error">当前载荷（%1$s）在 %3$d B/帧下需要 %2$s 个块（上限 %4$s）。请将每帧字节数调至至少 %5$d B。</string>
+
+    <!-- 导出动画 -->
+    <string name="export_action">导出动画</string>
+    <string name="export_title">导出循环动画</string>
+    <string name="export_desc">将当前数据流导出为无限循环 APNG 或编号 PNG 序列 ZIP，任何对准播放画面的摄像头均可恢复文件。</string>
+    <string name="export_format">导出格式</string>
+    <string name="export_format_apng">APNG</string>
+    <string name="export_format_zip">PNG 序列 (ZIP)</string>
+    <string name="export_fps">帧率</string>
+    <string name="export_scale">模块倍率</string>
+    <string name="export_cycles">轮播周期数</string>
+    <string name="export_estimate">%1$s 帧 · 约 %2$s · 时长 %3$s</string>
+    <string name="export_zip_limit">帧数过多（%1$s），超出经典 ZIP 上限（%2$s），请改用 APNG 或减少周期数。</string>
+    <string name="export_start">导出文件</string>
+    <string name="export_progress">正在渲染 %1$d%%（%2$d / %3$d）</string>
+    <string name="export_done">导出已保存</string>
+    <string name="export_failed">导出失败：%1$s</string>
+
+    <!-- 接收页 -->
+    <string name="receive_title">接收</string>
+    <string name="receive_permission_title">需要摄像头权限</string>
+    <string name="receive_permission_body">OpticalTransfer 仅在本地使用摄像头解码光学二维码流，绝不录制、不上传、不联网。</string>
+    <string name="receive_grant_camera">授权摄像头</string>
+    <string name="receive_open_settings">前往系统设置</string>
+    <string name="receive_start_camera">开始扫描</string>
+    <string name="receive_stop_camera">停止</string>
+    <string name="receive_searching">正在搜索光学数据流…</string>
+    <string name="receive_codes_locked">已锁定 %1$d 码</string>
+    <string name="receive_progress_blocks">%1$s%% · %2$s / %3$s 块</string>
+    <string name="receive_decoding_frames">%1$s 帧 · 解码中</string>
+    <string name="receive_estimating_time">正在估算时间…</string>
+    <string name="receive_eta_frames">约 %1$s · %2$s 帧</string>
+    <string name="receive_no_signal">没有反应？</string>
+    <string name="receive_tips_title">排障建议</string>
+    <string name="receive_tip_bytes">请在发送端将“每帧字节数”降至 %1$d B。2953 B 仅适合手机贴近直拍，普通显示器容易失焦。</string>
+    <string name="receive_tip_fps">仍无信号？请将发送端帧率降至 %1$d fps。</string>
+    <string name="receive_tip_fill">让二维码尽量填满取景框，并稳定手机避免自动对焦反复拉风箱。</string>
+    <string name="receive_tip_brightness">将发送屏幕亮度调至最高，并避开环境反光。</string>
+    <string name="receive_settings_title">接收设置</string>
+    <string name="receive_setting_camera">摄像头镜头</string>
+    <string name="receive_camera_auto">自动（后置）</string>
+    <string name="receive_camera_front">前置摄像头</string>
+    <string name="receive_camera_rear">后置 %1$s</string>
+    <string name="receive_setting_width">采集宽度</string>
+    <string name="receive_setting_fps">采集帧率</string>
+    <string name="receive_setting_workers">解码线程</string>
+    <string name="receive_auto_show">自动显示接收到的内容</string>
+    <string name="receive_auto_show_sub">关闭后，图片、音视频和文本将在点击“显示”后才展开。</string>
+    <string name="receive_camera_actual">当前：%1$s @ %2$d fps · %3$d 线程</string>
+    <string name="receive_camera_switch_failed">镜头切换失败，已保留原摄像头。</string>
+    <string name="receive_diagnostics_title">实时诊断</string>
+    <string name="receive_summary_title">传输摘要</string>
+    <string name="receive_metric_cap">采集 fps</string>
+    <string name="receive_metric_dec">解码 fps</string>
+    <string name="receive_metric_goodput">有效吞吐</string>
+    <string name="receive_metric_elapsed">用时</string>
+    <string name="receive_metric_frames">新帧 / 重复</string>
+    <string name="receive_metric_blocks">总块数 K</string>
+    <string name="receive_metric_block_len">块长度</string>
+    <string name="receive_metric_payload">载荷大小</string>
+
+    <!-- 结果页 -->
+    <string name="result_complete">传输完成</string>
+    <string name="result_text_received">已收到文本</string>
+    <string name="result_sha_verified">SHA-256 校验通过</string>
+    <string name="result_gzip_decompressed">gzip 已解压</string>
+    <string name="result_stats">%1$s · %2$s · %3$s</string>
+    <string name="result_save_file">保存 %1$s</string>
+    <string name="result_saved">已保存到设备</string>
+    <string name="result_receive_another">继续接收</string>
+    <string name="result_privacy_masked">已为隐私隐藏</string>
+    <string name="result_privacy_hint">点击“显示”以查看此%1$s。</string>
+    <string name="result_media_image">图片</string>
+    <string name="result_media_video">视频</string>
+    <string name="result_media_audio">音频</string>
+    <string name="result_media_text">文本</string>
+    <string name="result_clear_cache">清除媒体缓存</string>
+    <string name="result_cache_cleared">媒体缓存已清除</string>
+    <string name="result_failed_title">传输失败</string>
+    <string name="result_failed_detail">恢复出的数据未通过完整性校验，请重启发送端后重试。</string>
+
+    <!-- 版本裁决 -->
+    <string name="verdict_older_sender">对方屏幕正在以较旧的 Decimen 格式（v%1$d）发送，请更新发送设备。</string>
+    <string name="verdict_newer_sender">对方屏幕正在以较新的 Decimen 格式（v%1$d）发送，请更新 OpticalTransfer 后再接收。</string>
+    <string name="verdict_unsupported_flags">该数据流使用了当前版本无法读取的功能，请更新 OpticalTransfer 后再接收。</string>
+
+    <!-- 协议错误 -->
+    <string name="err_file_empty">请选择非空文件。</string>
+    <string name="err_file_over_limit">文件大小上限为 %1$s。</string>
+    <string name="err_file_name_too_long">文件名或媒体类型过长。</string>
+    <string name="err_inflate_overflow">恢复出的文件超出其声明的长度。</string>
+    <string name="err_container_truncated">恢复出的文件头不完整。</string>
+    <string name="err_container_bad_magic">恢复出的文件头无效。</string>
+    <string name="err_container_bad_compression">恢复出的文件使用了不支持的压缩方式。</string>
+    <string name="err_container_length_mismatch">恢复出的文件长度与其文件头不符。</string>
+    <string name="err_gzip_incomplete">恢复出的 gzip 数据不完整。</string>
+    <string name="err_gzip_length_mismatch">gzip 数据长度与其文件头不符。</string>
+    <string name="err_decompressed_length_mismatch">解压后的长度与其文件头不符。</string>
+    <string name="err_stream_checksum_mismatch">光学数据流校验和不匹配。</string>
+    <string name="err_sha256_failed">恢复出的文件未通过 SHA-256 校验。</string>
+    <string name="err_snippet_empty">发送前请先粘贴或输入文本。</string>
+    <string name="err_snippet_over_limit">文本片段上限为 %1$s。</string>
+    <string name="err_snippet_not_text">此数据流不是文本片段。</string>
+    <string name="err_snippet_bad_utf8">恢复出的文本不是有效的 UTF-8。</string>
+
+    <!-- 设置页 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_theme">主题模式</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_dynamic_color">动态取色（Material You）</string>
+    <string name="settings_dynamic_color_sub">在 Android 12+ 上跟随系统壁纸生成主题色。</string>
+    <string name="settings_section_optical">光学行为</string>
+    <string name="settings_default_preset">默认发送档位</string>
+    <string name="settings_auto_brightness">全屏自动最大亮度</string>
+    <string name="settings_auto_brightness_sub">全屏展示二维码时自动提亮屏幕，退出后恢复。</string>
+    <string name="settings_haptics">触觉反馈</string>
+    <string name="settings_haptics_sub">锁定信号与传输完成时提供细腻震动提示。</string>
+    <string name="settings_section_privacy">隐私与存储</string>
+    <string name="settings_media_cache">临时媒体缓存</string>
+    <string name="settings_media_cache_empty">空（0 B）</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_about_sub">协议、兼容与项目信息</string>
+    <string name="settings_section_protocol">协议与兼容</string>
+    <string name="settings_wire_version">帧协议版本</string>
+    <string name="settings_wire_version_value">Wire v3 · DCF2 · 系统化轮播 LT 喷泉码</string>
+    <string name="settings_interop">互通说明</string>
+    <string name="settings_interop_value">兼容 decimen.app v0.5.0+ 及其他 OpticalTransfer 设备。</string>
+
+    <!-- 关于页 -->
+    <string name="about_title">关于</string>
+    <string name="about_tagline">纯光学空气隔离文件与文本传输</string>
+    <string name="about_section_project">项目信息</string>
+    <string name="about_author">作者</string>
+    <string name="about_github">GitHub 仓库</string>
+    <string name="about_back">返回</string>
+</resources>
